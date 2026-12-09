@@ -9,7 +9,7 @@ nixos is an operating system built on the linux kernel, and which follows two ma
    - breakage becomes rare, difficult
 2. reproducibile
    - individual pieces of software are isolated from one another
-    - packages (apps, etc) know exactly what they depend on (other bits of software)
+      - packages (apps, etc) know exactly what they depend on (other bits of software)
    - as such, if it can run on one machine, it understand how to on another
 
 ## what is a flake?
