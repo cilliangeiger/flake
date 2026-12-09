@@ -1,0 +1,32 @@
+#Toolbar {
+	padding-block: 10px 10px !important;
+	writing-mode: horizontal-tb !important;
+}
+
+#TabsToolbar {
+    visibility: collapse !important;
+    margin-top: 2px !important;
+}
+
+#navigator-toolbox {
+	margin-bottom: -1px !important;
+}
+
+#sidebar-box #sidebar-header {
+  display: none !important;
+}
+
+#sidebar-box {
+  border-inline-start: none !important;
+  box-shadow: none !important;
+  margin-inline-start: 0 !important;
+  padding-inline-start: 0 !important;
+}
+
+#sidebar-splitter { 
+  border-color: transparent !important;
+}
+
+#star-button-box {
+display:none !important;
+}
