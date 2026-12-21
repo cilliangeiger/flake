@@ -81,10 +81,7 @@
     musescore # <------------- ## MUSIC SCORING
     cardinal # <-------------- ## MODULAR SYNTH
     hydrogen # <-------------- ## DRUM MACHINE
-  ];
-  
-  ### FONTS
-  fonts.packages = with pkgs; [
+    ### FONTS
     noto-fonts
     montserrat
     times-newer-roman
@@ -94,7 +91,7 @@
   ];
   
   #### CONFIGURATION
-  security.rtkit.enable = true; ## REAL TIME AUDIO
+  ### ENABLE PIPEWIRE W/ ALSA, PULSE, JACK
   services.pipewire = {
     enable = true;
     alsa.enable = true;
@@ -108,11 +105,12 @@
   services.gnome.games.enable = false; ## DISABLE DEFAULT GAMES
   services.gnome.core-developer-tools.enable = false; # DISABLE DEVELOPER TOOLS
 
-  environment.variables.EDITOR = "neovim"; ## DEFAULT TEXT EDITOR = NEOVIM
+  fonts.fontconfig.enable = true; ## FONT DISCOVERY
+
+  home.sessionVariables = { EDITOR = "neovim"; }; ## DEFAULT TEXT EDITOR = NEOVIM
   
   ### AUDIO PLUGIN PATHES
-  environment.pathsToLink = [ "/lib/lv2" "/lib/ladspa" "/lib/vst" "/lib/vst3" ];
-  environment.variables = {
+  home.sessionPath = {
     LV2_PATH = "/run/current-system/sw/lib/lv2:$HOME/.lv2";
     LADSPA_PATH = "/run/current-system/sw/lib/ladspa:$HOME/.ladspa";
     VST_PATH = "/run/current-system/sw/lib/vst:$HOME/.vst";

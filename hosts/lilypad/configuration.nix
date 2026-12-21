@@ -27,6 +27,8 @@
   networking.hostName = "lilypad"; ## HOSTNAME
   networking.networkmanager.enable = true; ## ENABLE NETWORKING
   networking.networkmanager.wifi.backend = "wpa_supplicant"; ## WIFI DRIVER = WPA
+  
+  security.rtkit.enable = true; ## REAL TIME AUDIO
 
   environment.systemPackages = with pkgs; [ wget git ]; ## REQUIRED PACKAGES
 
