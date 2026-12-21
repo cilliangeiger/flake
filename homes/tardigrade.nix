@@ -91,22 +91,7 @@
   ];
   
   #### CONFIGURATION
-  ### ENABLE PIPEWIRE W/ ALSA, PULSE, JACK
-  services.pipewire = {
-    enable = true;
-    alsa.enable = true;
-    pulse.enable = true;
-    jack.enable = true;
-  };
-  
-  services.displayManager.gdm.enable = true; ## ENABLE GNOME DISPLAY
-  services.desktopManager.gnome.enable = true; ## ENABLE GNOME DESKTOP
-  services.gnome.core-apps.enable = false; ## DISABLE DEFAULT APPS
-  services.gnome.games.enable = false; ## DISABLE DEFAULT GAMES
-  services.gnome.core-developer-tools.enable = false; # DISABLE DEVELOPER TOOLS
-
   fonts.fontconfig.enable = true; ## FONT DISCOVERY
-
   home.sessionVariables = { EDITOR = "neovim"; }; ## DEFAULT TEXT EDITOR = NEOVIM
   
   ### AUDIO PLUGIN PATHES

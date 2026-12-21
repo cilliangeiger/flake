@@ -36,9 +36,22 @@ in
   networking.networkmanager.enable = true; ## ENABLE NETWORKING
   networking.networkmanager.wifi.backend = "wpa_supplicant"; ## WIFI DRIVER = WPA
 
+  ### ENABLE PIPEWIRE W/ ALSA, PULSE, JACK
   security.rtkit.enable = true; ## REAL TIME AUDIO
-
+  services.pipewire = {
+    enable = true;
+    alsa.enable = true;
+    pulse.enable = true;
+    jack.enable = true;
+  };
+  
   environment.systemPackages = with pkgs; [ wget git ]; ## REQUIRED PACKAGES
+
+  services.displayManager.gdm.enable = true; ## ENABLE GNOME DISPLAY
+  services.desktopManager.gnome.enable = true; ## ENABLE GNOME DESKTOP
+  services.gnome.core-apps.enable = false; ## DISABLE DEFAULT APPS
+  services.gnome.games.enable = false; ## DISABLE DEFAULT GAMES
+  services.gnome.core-developer-tools.enable = false; # DISABLE DEVELOPER TOOLS
 
   ### USER
   users.users."tartigrade" = {
