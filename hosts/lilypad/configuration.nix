@@ -20,6 +20,8 @@
   boot.kernelParams = [ "quiet" "appledrm.show_notch=1" ]; # QUIET BOOT, SHOW NOTCH
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ]; # ENABLE FLAKES, COMMANDS
+  allowUnfree = true; ## ALLOW UNFREE PACKAGES
+  nixpkgs.config.allowBroken = true; ## ALLOW BROKEN PACKAGES
 
   time.timeZone = "America/Chicago"; ## TIMEZONE
   i18n.defaultLocale = "en_US.UTF-8"; ## LOCALE
