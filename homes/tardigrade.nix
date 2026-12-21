@@ -33,7 +33,7 @@
     ### NIXPKGS CONFIG
     config = {
       allowUnfree = true; ## ALLOW UNFREE PACKAGES
-      nixpkgs.config.allowBroken = true; ## ALLOW BROKEN PACKAGES
+      allowBroken = true; ## ALLOW BROKEN PACKAGES
     };
   };
 

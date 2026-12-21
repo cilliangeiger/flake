@@ -28,7 +28,7 @@ in
   boot.loader.efi.canTouchEfiVariables = true; ## ENABLE EFI TOUCH
   
   nix.settings.experimental-features = [ "nix-command" "flakes" ]; ## ENABLE FLAKES, COMMANDS
-  allowUnfree = true; ## ALLOW UNFREE PACKAGES
+  nixpkgs.config.allowUnfree = true; ## ALLOW UNFREE PACKAGES
   nixpkgs.config.allowBroken = true; ## ALLOW BROKEN PACKAGES
 
   time.timeZone = "America/Chicago"; ## TIMEZONE
