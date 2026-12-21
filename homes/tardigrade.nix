@@ -116,14 +116,6 @@
     VST_PATH = "/run/current-system/sw/lib/vst:$HOME/.vst";
     VST3_PATH = "/run/current-system/sw/lib/vst3:$HOME/.vst3";
   };
-  
-  ### PRINTING
-  services.printing.enable = true; ## ENABLE PRINTING
-  services.avahi = {
-    enable = true;
-    nssmdns4 = true;
-    openFirewall = true;
-  };
 
   programs.home-manager.enable = true; ## ENABLE HOME-MANAGER
   home.stateVersion = "26.11"; ## https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion

@@ -51,6 +51,14 @@ in
     ];
   };
   
+  ### PRINTING
+  services.printing.enable = true; ## ENABLE PRINTING
+  services.avahi = {
+    enable = true;
+    nssmdns4 = true;
+    openFirewall = true;
+  };
+  
   ### FLATPAK
   services.flatpak = {
     enable = true;

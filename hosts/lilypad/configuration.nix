@@ -38,6 +38,14 @@
     description = "Water Bear";
     extraGroups = [ "wheel" ]; # Enable ‘sudo’ for the user.
   };
+  
+  ### PRINTING
+  services.printing.enable = true; ## ENABLE PRINTING
+  services.avahi = {
+    enable = true;
+    nssmdns4 = true;
+    openFirewall = true;
+  };
 
   system.stateVersion = "26.11"; ## https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
 }
