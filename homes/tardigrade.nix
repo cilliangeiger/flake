@@ -96,10 +96,10 @@
   
   ### AUDIO PLUGIN PATHES
   home.sessionPath = [
-    LV2_PATH = "/run/current-system/sw/lib/lv2:$HOME/.lv2";
-    LADSPA_PATH = "/run/current-system/sw/lib/ladspa:$HOME/.ladspa";
-    VST_PATH = "/run/current-system/sw/lib/vst:$HOME/.vst";
-    VST3_PATH = "/run/current-system/sw/lib/vst3:$HOME/.vst3";
+    "/run/current-system/sw/lib/lv2:$HOME/.lv2"
+    "/run/current-system/sw/lib/ladspa:$HOME/.ladspa"
+    "/run/current-system/sw/lib/vst:$HOME/.vst"
+    "/run/current-system/sw/lib/vst3:$HOME/.vst3"
   ];
 
   programs.home-manager.enable = true; ## ENABLE HOME-MANAGER
